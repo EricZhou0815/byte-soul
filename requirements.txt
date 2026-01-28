@@ -1,0 +1,4 @@
+RestrictedPython>=6.1
+requests
+numpy
+openai

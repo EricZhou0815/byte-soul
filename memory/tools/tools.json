@@ -1,0 +1,16 @@
+{
+  "tools": [
+    {
+      "tool_name": "web_search",
+      "description": "A system tool to simulate web search",
+      "sandboxed": false,
+      "function": null
+    },
+    {
+      "tool_name": "double_numbers",
+      "description": "Self-created tool: doubles numbers in input",
+      "sandboxed": true,
+      "code": "def run(inputs):\n    data = inputs['numbers']\n    result = [x*2 for x in data]\n    return result\nresult = run(inputs)"
+    }
+  ]
+}
