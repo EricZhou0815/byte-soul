@@ -5,7 +5,7 @@ from goal_generator.goal_generator import GoalGenerator
 from planner.planner import Planner
 from reflection.reflection import Reflection
 from tool_creation.tool_creator import ToolCreator
-from llm.dummy_llm import DummyLLM
+from llm.openai_llm import OpenAI_LLM
 
 # -----------------------------
 # Initialize components
