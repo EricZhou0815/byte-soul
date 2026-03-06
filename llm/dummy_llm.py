@@ -1,4 +1,4 @@
-from llm.llm_interface import LLMInterface
+from llm.openai_llm import OpenAI_LLM
 
 class DummyLLM(LLMInterface):
     def generate_text(self, prompt, max_tokens=256):
